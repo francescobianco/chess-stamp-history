@@ -1,1 +1,1 @@
-# chess-stamp-history
+# Chess Stamp History
